@@ -1,0 +1,1 @@
+ALTER TABLE generations ADD COLUMN pitch_semitones INTEGER NOT NULL DEFAULT 0;
